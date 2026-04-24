@@ -42,7 +42,11 @@ Even though "cost" and "pricing" are different words, the system correctly ident
 {
   "query": "What is the cost?"
 }
-✅ Sample Output
+```
+
+### ✅ Sample Output
+
+```bash
 {
   "query": "What is the cost?",
   "top_match": {
@@ -73,7 +77,7 @@ This system can be integrated into KeaBuilder as follows:
 
 ### Production Flow:
 
-
+```bash
 User Input (KeaBuilder UI)
 ↓
 Node.js Backend
@@ -83,6 +87,7 @@ Python ML Service (REST API)
 Similarity Model
 ↓
 Response
+```
 
 
 ---
