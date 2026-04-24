@@ -1,0 +1,8 @@
+{
+  "query": "What is the cost?",
+  "top_match": {
+    "id": "lead_002",
+    "text": "Please share pricing plans"
+  },
+  "score": 0.3593553304672241
+}
